@@ -52,15 +52,15 @@ class _nvigtionPageState extends State<nvigtionPage> {
                 },
                 child: Text('Get.toNamed(/next)'),
               ),
-              ElevatedButton(
-                onPressed: () {
-                  Get.off(
-                    NextScrean(),
-                    arguments: 'hello world from Get.off()',
-                  );
-                },
-                child: Text('Get.off(Nextscrean())'),
-              ),
+              // ElevatedButton(
+              //   onPressed: () {
+              //     Get.off(
+              //       NextScrean(),
+              //       arguments: 'hello world from Get.off()',
+              //     );
+              //   },
+              //   child: Text('Get.off(Nextscrean())'),
+              // ),
             ],
           ),
         ),
